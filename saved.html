@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Saved Jobs</title>
+</head>
+<body>
+
+    <h1>Saved Jobs</h1>
+
+    <a href="/">Home</a>
+
+    <hr>
+
+    {% for job in jobs %}
+
+        <h3>{{ job[1] }}</h3>
+
+        <p>Company: {{ job[2] }}</p>
+
+        <p>Location: {{ job[3] }}</p>
+
+        <a href="{{ job[4] }}"
+           target="_blank">
+
+           View Job
+
+        </a>
+
+        <hr>
+
+    {% endfor %}
+
+</body>
+</html>
